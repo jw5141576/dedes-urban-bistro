@@ -1,447 +1,434 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dede's Urban Bistro</title>
-    <link rel="stylesheet" href="style.css">    
-</head>
-<body>
-    <header class="site-header">
-        <div class="header-container">
-            <a class="profile-logo" href="#the bistro" aria-label="Dede's Urban Bistro - home">
-                <img 
-                    src="./images/Dede’s Urban Bistro Chef Emblem.png" 
-                    alt="Dede's Urban Bistro Logo"
-                    width="300"
-                    height="300"
-                >
-            </a>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Dede's Urban Bistro</title>
+        <link rel="preconnect" href="https://googleapis.com">
+        <link rel="preconnect" href="https://gstatic.com" crossorigin>
+        <link href="https://googleapis.com" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
 
-            <button 
-                class="menu-toggle"
-                id="menu-toggle"
-                type="button"
-                aria-label="Closed navigation menu"
-                aria-expanded="false"
-                aria-controls="main-navigation"
-                >                
-            </button>
+    <body>
 
-            <nav class="site-nav" id="main-navigation" aria-label="Main-navigation">
-                <ul>
-                    <li><a href="#the bistro">The Bistro</a></li>
-                    <li><a href="#about">About Us</a></li>
-                    <li><a href="#menu">Menu</a></li>
-                    <li><a href="#catering & events">Catering & Events</a></li>
-                    <li><a href="#the vault">The Vault</a></li>
-                    <li><a href="#bookings">Bookings</a></li>
-                    <li><a href="#contacts">Contact Us</a></li>
-                </ul>
-           </nav>
-        </div>
-    </header>
+        <header class="site-header">
+            <div class="container header-inner">
+                <a href="#hero" class="brand-logo" aria-label="Dede's Urban Bistro Home">
+                    <img src="./images/Dede’s Urban Bistro Logo.png" alt="Dede's Urban Bistro Logo">
+                </a>
 
-    <main id="the bistro">
-        <section id="home" class="hero-section">
-            <div class="hero-container">
-                <div class="hero-content">
-                    <span class="hero-eyebrow">WELCOME TO DEDE'S URBAN BISTRO</span>
-                    <h1>Where Great Food Meets Urban Elegance</h1>
-                    <p> Experience exceptional culinary delights in a sophisticated
-                        urban setting. We bring together innovative cuisine,
-                        responsibly sourced ingredients and genuine hospitality
-                        to create memorable dining experiences.
-                    </p>
+                <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-navigation" aria-label="Open navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
 
-                    <ul class="hero-highlights">
-                        <li>Exceptional Cuisine</li>
-                        <li>Urban Ambience</li>
-                        <li>Memorable Moments</li>
+                <nav class="site-nav" id="main-navigation">
+                    <ul>
+                        <li><a href="#hero">The Bistro</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#catering">Catering & Events</a></li>
+                        <li><a href="#vault">The Vault</a></li>
+                        <li><a href="#contacts">Contact</a></li>
+                        <li><a href="#bookings" class="nav-cta">Book a Table</a></li>
                     </ul>
-                    
-                    <div class="hero-actions">
-                        <a class= "btn btn-primary" href="Bookings">
-                            Bookings
-                        </a>
+                </nav>
+            </div>
+        </header>
 
-                        <a class="btn btn-secondary" href="Menu">
-                            Menu
-                        </a>
+        <main id="the bistro">  
+            <section id="hero" class="hero-section">
+                <div class="container hero-grid">
+                    <div class="hero-content">
+                        <span class="eyebrow">Nairobi's Modern Culinary Haven</span>
+                        <h1>
+                            Where Urban Rhythm Meets
+                            <span>Artisanal Flavour.</span>
+                        </h1>
+                        <p class="hero-lead">
+                            Skip the ordinary dining routine. Experience chef-crafted urban plates, seamless phone-to-table ordering, and interactive dining perks inside The Vault.
+                        </p>
+                        <ul class="hero-pills">
+                            <li>Chef-Crafted Urban Menu</li>
+                            <li>Instant Phone-to-POS Ordering</li>
+                            <li>Interactive Vault Rewards</li>
+                        </ul>
+                        <div class="hero-actions">
+                            <a href="#bookings" class="btn btn-primary">Book a Table</a>
+                            <a href="#menu" class="btn btn-outline">Explore Menu</a>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual">
+                        <div class="image-frame">
+                            <img src="./images/Dede’s Urban Bistro Chef Showcase.png" alt="Chef Dede at Dede's Urban Bistro">
+                        </div>
                     </div>
                 </div>
+            </section>
 
-                <div class="hero-image">
-                    <img 
-                        src="./images/Restaurant green 1.jpg" 
-                        alt="Dede's Urban Bistro Hero Image"
-                        width="600"
-                        height="400"
+            <section id="about" class="about-section">
+                <div class="about-container">
+                    <h2>About Us</h2>
+                    <p>
+                        Dede's Urban Bistro is a culinary haven where the art of cooking 
+                        meets the rhythm of city life. Our mission is to provide an exceptional
+                        dining experience that combines innovative cuisine, 
+                        a welcoming atmosphere, and impeccable service. We are 
+                        committed to sourcing the finest ingredients and crafting 
+                        dishes that delight the senses.
+                    </p>
+                </div>
+
+                <div class="about-image">
+                    <img src="./images/Dede’s Urban Bistro Chef Showcase.png" 
+                    alt="Dede's Urban Bistro Chef Showcase"
+                    width="600"
+                    height="375"
                     >
                 </div>
-            </div>
-        </section>
 
-        <section id="about" class="about-section">
-            <div class="about-container">
-                <h2>About Us</h2>
-                <p>
-                    Dede's Urban Bistro is a culinary haven where the art of cooking 
-                    meets the rhythm of city life. Our mission is to provide an exceptional
-                    dining experience that combines innovative cuisine, 
-                    a welcoming atmosphere, and impeccable service. We are 
-                    committed to sourcing the finest ingredients and crafting 
-                    dishes that delight the senses.
-                </p>
-            </div>
+                <div class="about-content">
+                    <h3>Our Story</h3>
+                    <p>
+                        Founded by Chef Dede, our bistro was born out of a passion for 
+                        creating memorable dining experiences. With years of culinary 
+                        expertise and a love for the vibrant city life, Chef Dede has 
+                        crafted a menu that reflects both innovation and tradition.
+                    </p>
+                </div>
 
-            <div class="about-image">
-                <img src="./images/Dede’s Urban Bistro Chef Showcase.png" 
-                 alt="Dede's Urban Bistro Chef Showcase"
-                 width="600"
-                 height="375"
-                >
-            </div>
+                <div class="mission-statement">
+                    <h3>Our Mission</h3>
+                    <p>
+                        At Dede's Urban Bistro, we are dedicated to providing an exceptional 
+                        dining experience that combines innovative cuisine, a welcoming atmosphere, 
+                        and impeccable service. Our commitment to excellence drives everything we do.
+                    </p>
+                </div>
 
-            <div class="about-content">
-                <h3>Our Story</h3>
-                <p>
-                    Founded by Chef Dede, our bistro was born out of a passion for 
-                    creating memorable dining experiences. With years of culinary 
-                    expertise and a love for the vibrant city life, Chef Dede has 
-                    crafted a menu that reflects both innovation and tradition.
-                </p>
-            </div>
+                <div class="vision-statement">
+                    <h3>Our Vision</h3>
+                    <p>
+                        Our vision is to become a leading destination for food enthusiasts, 
+                        where every visit is an opportunity to explore new flavors, 
+                        connect with the community, and create lasting memories.
+                    </p>
 
-            <div class="mission-statement">
-                <h3>Our Mission</h3>
-                <p>
-                    At Dede's Urban Bistro, we are dedicated to providing an exceptional 
-                    dining experience that combines innovative cuisine, a welcoming atmosphere, 
-                    and impeccable service. Our commitment to excellence drives everything we do.
-                </p>
-            </div>
+                </div>
 
-            <div class="vision-statement">
-                <h3>Our Vision</h3>
-                <p>
-                    Our vision is to become a leading destination for food enthusiasts, 
-                    where every visit is an opportunity to explore new flavors, 
-                    connect with the community, and create lasting memories.
-                </p>
+                <div class="values">
+                    <h3>Our Values</h3>
+                    <ul>
+                        <li>Quality: We use only the finest ingredients to create our dishes.</li>
+                        <li>Innovation: We continuously explore new culinary techniques and flavors.</li>
+                        <li>Community: We strive to be an integral part of the local community.</li>
+                        <li>Sustainability: We are committed to environmentally responsible practices.</li>
+                    </ul>
+                </div>
 
-            </div>
+                <div class="team">
+                    <h3>Meet Our Team</h3>
+                    <p>
+                        Built from the ground up, our founding team brings a shared passion 
+                        for food and genuine hospitality straight to your table. Because we 
+                        are small and hands-on, we personally oversee every detail from 
+                        crafting each dish to welcoming you through our doors ensuring a 
+                        memorable dining experience for all.
+                    </p>
 
-            <div class="values">
-                <h3>Our Values</h3>
-                <ul>
-                    <li>Quality: We use only the finest ingredients to create our dishes.</li>
-                    <li>Innovation: We continuously explore new culinary techniques and flavors.</li>
-                    <li>Community: We strive to be an integral part of the local community.</li>
-                    <li>Sustainability: We are committed to environmentally responsible practices.</li>
-                </ul>
-            </div>
+                    <ul>
+                        <li>
+                            Belinda Ouko - General Manager & Founder
+                            <img 
+                                src="./images/Belinda 1.jfif" 
+                                alt="Belinda Image"
+                                width="300"
+                                height="450 "
+                            >
 
-            <div class="team">
-                <h3>Meet Our Team</h3>
-                <p>
-                    Built from the ground up, our founding team brings a shared passion 
-                    for food and genuine hospitality straight to your table. Because we 
-                    are small and hands-on, we personally oversee every detail from 
-                    crafting each dish to welcoming you through our doors ensuring a 
-                    memorable dining experience for all.
-                </p>
+                        </li>
+                        <li>
+                            Jeremy Ouko - Senior Advisor & Co-Founder
+                            <img 
+                                src="./images/Jeremy 1.jfif" 
+                                alt="Jeremy Image"
+                                width="300"
+                                height="450"
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </section>
+            
+            <section id="menu" class="menu-section">
 
-                <ul>
-                    <li>
-                        Belinda Ouko - General Manager & Founder
-                        <img 
-                            src="./images/Belinda 1.jfif" 
-                            alt="Belinda Image"
-                            width="300"
-                            height="450 "
+                <div class="menu-container">
+                    <h2>Place your order</h2>
+                    <p>Browse our full menu and place your order directly from your phone.</p>
+                    <a href="https://your-pos-ordering-link.com" 
+                        target="_blank" 
+                        rel="noopener noreferrer" 
+                        class="order-btn"
                         >
+                        View Menu & Order Now
+                    </a>
+                </div>
+            </section>
 
-                    </li>
-                    <li>
-                        Jeremy Ouko - Senior Advisor & Co-Founder
-                        <img 
-                            src="./images/Jeremy 1.jfif" 
-                            alt="Jeremy Image"
-                            width="300"
-                            height="450"
-                        >
-                    </li>
-                </ul>
-            </div>
-        </section>
+            <section id="catering & events" class="catering-section">
+                <div class="catering-container">
+                    <h2>Catering & Events</h2>
+                    <p>Let us bring the taste of Dede's Urban Bistro to your next event. 
+                        We offer catering services for private parties, corporate events, 
+                        and special occasions.
+                    </p>
+                    <a href="#bookings" class="btn">Book Catering Services</a>
+                </div>
+
+                <div class="catering-content">
+                    <h2>Explore our catalogue</h2>
+                    <p>
+                        Our catering menu features a wide range of options to suit any event. 
+                        From elegant hors d'oeuvres to hearty main courses, we can customize 
+                        our offerings to meet your specific needs and preferences.
+                    </p>
+
+                    <h3>By Event / Occasion Type</h3>
+                    <ul>
+                        <li>Corporate Events
+                            <p>
+                            Food and beverage service for business functions like board meetings,
+                            office lunches, seminars, product launches, and large conferences.
+                            </p>
+
+                            <img 
+                                src="./images/01-corporate-events.jpg" 
+                                alt="corporate events"
+                                width="300"
+                                height="250"
+                            >
+                        </li>
+
+                        <li>Wedding Parties
+                            <p>
+                            Specialized service for wedding ceremonies and receptions, 
+                            often featuring tastings, multi-course meal design, and close 
+                            coordination with wedding planners and venues.
+                            </p>
+
+                            <img 
+                                src="./images/Elegant Garden Wedding Cake Cutting.png" 
+                                alt="Elegant Garden Wedding Cake Cutting"
+                                width="300"
+                                height="215"
+                            >
+                        </li>
+
+                        <li>Private Parties
+                            <p>
+                            Tailored dining for personal milestones such as birthday parties, 
+                            family reunions, anniversaries, and baby showers.
+                            </p>
+
+                            <img 
+                                src="./images/03-private-parties.jpg" 
+                                alt="private parties"
+                                width="300"
+                                height="300"
+                            >
+                        </li>
+
+                        <li>Special Occasions
+                            <p>
+                                Catering for unique events like holiday celebrations, 
+                                themed parties, and community gatherings.
+                            </p>
+
+                            <img 
+                                src="./images/04-special-occasions.jpg" 
+                                alt="special occasion"
+                                width="300"
+                                height="300"
+                            >
+                        </li>
+                    </ul>
+
+                    <h3>By Service Style & Format</h3>
+                    <ul>
+                        <li>Full Service Catering
+                            <p>
+                                End-to-end event management that includes menu planning, 
+                                cooking, on-site setup, professional servers, bartenders, 
+                                and post-event cleanup.
+                            </p>
+
+                            <img 
+                                src="./images/05-full-service-catering.jpg" 
+                                alt="full service catering"
+                                width="300"
+                                height="250"
+                            >
+                        </li>
+
+                        <li>Food Truck & Mobile Catering
+                            <p>
+                                On-site preparation and serving from a mobile vehicle or 
+                                portable pop-up kitchen, popular for outdoor events and festivals.
+                            </p>
+
+                            <img 
+                                src="./images/06-food-truck-mobile-catering.jpg" 
+                                alt="food truck mobile catering"
+                                width="300"
+                                height="250"
+                            >
+                        </li>
+
+                        <li>Drop-Off Catering
+                            <p>
+                                Food prepared off-site and delivered in disposable or semi-reusable
+                                containers directly to the venue, without on-site staff or active cleanup.
+                            </p>
+
+                            <img 
+                                src="./images/07-drop-off-catering.jpg" 
+                                alt="drop off catering"
+                                width="300"
+                                height="250"
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="the vault" class="the vault-section">
+                <div class="the vault container"
+
+                    <div class="vault-heading">
+                        <span class="vault-tag">THE DEDE'S EXPERIENCE</span>
+                        <h2>Welcome to <span>The Vault</span></h2>
+                        <p>Where great food meets great fun. Play, earn rewards and enjoy the experience!</p>
+                    </div>
+
+                    <div class="vault-games">
+
+                    
+                        <div class="vault-game-card">
+                        <div class="game-icon">🎡</div>
+                        <span class="game-label">LUCKY WHEEL</span>
+                        <h3>Spin & Win</h3>
+                        <p>Feeling lucky? Spin the wheel and discover your surprise reward.</p>
+                        <button class="vault-btn" onclick="openVaultGame('spin')">
+                            PLAY NOW <span>→</span>
+                        </button>
+                    </div>
+
         
-        <section id="menu" class="menu-section">
-
-            <div class="menu-container">
-                <h2>Place your order</h2>
-                <p>Browse our full menu and place your order directly from your phone.</p>
-                <a href="https://your-pos-ordering-link.com" 
-                    target="_blank" 
-                    rel="noopener noreferrer" 
-                    class="order-btn"
-                    >
-                    View Menu & Order Now
-                </a>
-            </div>
-        </section>
-
-        <section id="catering & events" class="catering-section">
-            <div class="catering-container">
-                <h2>Catering & Events</h2>
-                <p>Let us bring the taste of Dede's Urban Bistro to your next event. 
-                    We offer catering services for private parties, corporate events, 
-                    and special occasions.
-                </p>
-                <a href="#bookings" class="btn">Book Catering Services</a>
-            </div>
-
-            <div class="catering-content">
-                <h2>Explore our catalogue</h2>
-                <p>
-                    Our catering menu features a wide range of options to suit any event. 
-                    From elegant hors d'oeuvres to hearty main courses, we can customize 
-                    our offerings to meet your specific needs and preferences.
-                </p>
-
-                <h3>By Event / Occasion Type</h3>
-                <ul>
-                    <li>Corporate Events
-                        <p>
-                         Food and beverage service for business functions like board meetings,
-                         office lunches, seminars, product launches, and large conferences.
-                        </p>
-
-                        <img 
-                            src="./images/01-corporate-events.jpg" 
-                            alt="corporate events"
-                            width="300"
-                            height="250"
-                        >
-                    </li>
-
-                    <li>Wedding Parties
-                        <p>
-                         Specialized service for wedding ceremonies and receptions, 
-                         often featuring tastings, multi-course meal design, and close 
-                         coordination with wedding planners and venues.
-                        </p>
-
-                        <img 
-                            src="./images/Elegant Garden Wedding Cake Cutting.png" 
-                            alt="Elegant Garden Wedding Cake Cutting"
-                            width="300"
-                            height="215"
-                        >
-                    </li>
-
-                    <li>Private Parties
-                        <p>
-                         Tailored dining for personal milestones such as birthday parties, 
-                         family reunions, anniversaries, and baby showers.
-                        </p>
-
-                        <img 
-                            src="./images/03-private-parties.jpg" 
-                            alt="private parties"
-                            width="300"
-                            height="300"
-                        >
-                    </li>
-
-                    <li>Special Occasions
-                        <p>
-                            Catering for unique events like holiday celebrations, 
-                            themed parties, and community gatherings.
-                        </p>
-
-                        <img 
-                            src="./images/04-special-occasions.jpg" 
-                            alt="special occasion"
-                            width="300"
-                            height="300"
-                        >
-                    </li>
-                </ul>
-
-                <h3>By Service Style & Format</h3>
-                <ul>
-                    <li>Full Service Catering
-                        <p>
-                            End-to-end event management that includes menu planning, 
-                            cooking, on-site setup, professional servers, bartenders, 
-                            and post-event cleanup.
-                        </p>
-
-                        <img 
-                            src="./images/05-full-service-catering.jpg" 
-                            alt="full service catering"
-                            width="300"
-                            height="250"
-                        >
-                    </li>
-
-                    <li>Food Truck & Mobile Catering
-                        <p>
-                            On-site preparation and serving from a mobile vehicle or 
-                            portable pop-up kitchen, popular for outdoor events and festivals.
-                        </p>
-
-                        <img 
-                            src="./images/06-food-truck-mobile-catering.jpg" 
-                            alt="food truck mobile catering"
-                            width="300"
-                            height="250"
-                        >
-                    </li>
-
-                    <li>Drop-Off Catering
-                        <p>
-                            Food prepared off-site and delivered in disposable or semi-reusable
-                            containers directly to the venue, without on-site staff or active cleanup.
-                        </p>
-
-                        <img 
-                            src="./images/07-drop-off-catering.jpg" 
-                            alt="drop off catering"
-                            width="300"
-                            height="250"
-                        >
-                    </li>
-                </ul>
-            </div>
-        </section>
-
-        <section id="the vault" class="the vault-section">
-            <div class="the vault container"
-
-                <div class="vault-heading">
-                    <span class="vault-tag">THE DEDE'S EXPERIENCE</span>
-                    <h2>Welcome to <span>The Vault</span></h2>
-                    <p>Where great food meets great fun. Play, earn rewards and enjoy the experience!</p>
-                </div>
-
-                <div class="vault-games">
-
-                
                     <div class="vault-game-card">
-                    <div class="game-icon">🎡</div>
-                    <span class="game-label">LUCKY WHEEL</span>
-                    <h3>Spin & Win</h3>
-                    <p>Feeling lucky? Spin the wheel and discover your surprise reward.</p>
-                    <button class="vault-btn" onclick="openVaultGame('spin')">
+                        <div class="game-icon">🧠</div>
+                        <span class="game-label">TEST YOUR KNOWLEDGE</span>
+                        <h3>Foodie Trivia</h3>
+                        <p>How much do you really know about food, cooking and flavours?</p>
+                        <button class="vault-btn" onclick="openVaultGame('trivia')">
+                        PLAY NOW <span>→</span>
+                        </button>
+                    </div>
+
+            
+                    <div class="vault-game-card">
+                        <div class="game-icon">🎟️</div>
+                        <span class="game-label">MYSTERY REWARD</span>
+                        <h3>Scratch & Win</h3>
+                        <p>Scratch away the mystery and reveal what's waiting for you.</p>
+                        <button class="vault-btn" onclick="openVaultGame('scratch')">
                         PLAY NOW <span>→</span>
                     </button>
+                    </div>
+
+            
+                    <div class="vault-game-card">
+                        <div class="game-icon">🍔</div>
+                        <span class="game-label">MEMORY CHALLENGE</span>
+                        <h3>Match the Meal</h3>
+                        <p>Find matching food pairs. Test your memory against the clock!</p>
+                        <button class="vault-btn" onclick="openVaultGame('memory')">
+                            PLAY NOW <span>→</span>
+                        </button>
+                    </div>
+
                 </div>
 
-    
-                <div class="vault-game-card">
-                    <div class="game-icon">🧠</div>
-                    <span class="game-label">TEST YOUR KNOWLEDGE</span>
-                    <h3>Foodie Trivia</h3>
-                    <p>How much do you really know about food, cooking and flavours?</p>
-                    <button class="vault-btn" onclick="openVaultGame('trivia')">
-                    PLAY NOW <span>→</span>
+                <div class="vault-play-area" id="vaultPlayArea">
+
+                    <button class="vault-close" onclick="closeVaultGame()">
+                    ✕ Close
                     </button>
+
+                <div id="vaultGameContent"></div>
+
                 </div>
 
-        
-                <div class="vault-game-card">
-                    <div class="game-icon">🎟️</div>
-                    <span class="game-label">MYSTERY REWARD</span>
-                    <h3>Scratch & Win</h3>
-                    <p>Scratch away the mystery and reveal what's waiting for you.</p>
-                    <button class="vault-btn" onclick="openVaultGame('scratch')">
-                    PLAY NOW <span>→</span>
-                </button>
+                <div class="vault-footer">
+                    <h3>Play More. Win More. Eat More.</h3>
+                    <p>Your next favourite experience could be one game away.</p>
                 </div>
+            </section>
 
-        
-                <div class="vault-game-card">
-                    <div class="game-icon">🍔</div>
-                    <span class="game-label">MEMORY CHALLENGE</span>
-                    <h3>Match the Meal</h3>
-                    <p>Find matching food pairs. Test your memory against the clock!</p>
-                    <button class="vault-btn" onclick="openVaultGame('memory')">
-                        PLAY NOW <span>→</span>
-                    </button>
+            <section id="bookings" class="booking-section">
+                <div class="booking-container">
+                    <h2>Bookings & Reservations</h2>
+                    <p>Reserve your table in advance to ensure a seamless dining experience. 
+                        We recommend booking ahead, especially during peak hours and weekends.
+                    </p>
+                    <a href="https://your-reservation-link.com" 
+                        target="_blank" 
+                        rel="noopener noreferrer" 
+                        class="reservation-btn"
+                        >
+                        Book a Table Now
+                    </a>
                 </div>
+            </section>
 
-            </div>
+            <section id="contacts" class="contacts-section">
+                <div class="contacts container">
+                    <p>
+                        Feel free to reach out to us for queries, feedback, 
+                        or any special requests. We value your input and look 
+                        forward to serving you.
+                    </p>
 
-            <div class="vault-play-area" id="vaultPlayArea">
+                    <ul>
+                        <li><a href="mailto:theoukosfamily@gmail.com">
+                            theouokosfamily@gmail.com
+                            <span aria-hidden="true">✉</span>
+                            </a>
+                        </li>
 
-                <button class="vault-close" onclick="closeVaultGame()">
-                 ✕ Close
-                </button>
+                        <li><a href="tel:+254700409757">
+                            +(254) 700409757
+                            <span aria-hidden="true">📞</span>
+                            </a>
+                        </li>
 
-            <div id="vaultGameContent"></div>
+                        <li><a href="tel:+254115386297">
+                            +(254) 115386297
+                            <span aria-hidden="true">📞</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </section>
 
-            </div>
+            <footer>
+                &copy; <span id="copyright-year">Dede's Urban Bistro. All rights reserved </span>
+            </footer>
 
-            <div class="vault-footer">
-                <h3>Play More. Win More. Eat More.</h3>
-                <p>Your next favourite experience could be one game away.</p>
-            </div>
-        </section>
-
-        <section id="bookings" class="booking-section">
-            <div class="booking-container">
-                <h2>Bookings & Reservations</h2>
-                <p>Reserve your table in advance to ensure a seamless dining experience. 
-                    We recommend booking ahead, especially during peak hours and weekends.
-                </p>
-                <a href="https://your-reservation-link.com" 
-                    target="_blank" 
-                    rel="noopener noreferrer" 
-                    class="reservation-btn"
-                    >
-                    Book a Table Now
-                </a>
-            </div>
-        </section>
-
-        <section id="contacts" class="contacts-section">
-            <div class="contacts container">
-                <p>
-                    Feel free to reach out to us for queries, feedback, 
-                    or any special requests. We value your input and look 
-                    forward to serving you.
-                </p>
-
-                <ul>
-                    <li><a href="mailto:theoukosfamily@gmail.com">
-                        theouokosfamily@gmail.com
-                        <span aria-hidden="true">✉</span>
-                        </a>
-                    </li>
-
-                    <li><a href="tel:+254700409757">
-                        +(254) 700409757
-                        <span aria-hidden="true">📞</span>
-                        </a>
-                    </li>
-
-                    <li><a href="tel:+254115386297">
-                        +(254) 115386297
-                        <span aria-hidden="true">📞</span>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-        </section>
-
-        <footer>
-            &copy; <span id="copyright-year">Dede's Urban Bistro. All rights reserved </span>
-        </footer>
-
-    </main>
-    <script src="script.js"></script>
+        </main>
+        <script src="script.js"></script>
     
-</body>
+    </body>
 </html>
