@@ -70,6 +70,7 @@
             </section>
 
             <!-------------ABOUT SECTION -->
+            
             <section id="about" class="about-section">
                 <div class="container">
                     <div class="section-heading centered">
@@ -126,6 +127,7 @@
                     </div>
 
                     <!-- CUSTOMER VALUE PROPOSITION (REPLACES FOUNDERS) -->
+
                     <div class="difference-block">
                         <div class="difference-header">
                             <span class="eyebrow">Why Dine With Us</span>
@@ -169,6 +171,7 @@
             </section>
 
             <!----------MENU & DIRECT ORDERING SECTION-->
+
             <section id="menu" class="menu-section">
                 <div class="container">
                     <div class="menu-callout">
@@ -291,77 +294,58 @@
                 </div>
             </section>
 
+            <!-----THE VAULT SECTION -->
 
-            <section id="the vault" class="the vault-section">
-                <div class="the vault container"></div>
-
-                    <div class="vault-heading">
-                        <span class="vault-tag">THE DEDE'S EXPERIENCE</span>
+            <section id="vault" class="vault-section">
+                <div class="container">
+                    <div class="section-heading centered">
+                        <span class="vault-badge">The Dede's Experience</span>
                         <h2>Welcome to <span>The Vault</span></h2>
-                        <p>Where great food meets great fun. Play, earn rewards and enjoy the experience!</p>
+                        <p>
+                            Where great food meets great fun. Play interactive mini-games at your table or online to unlock instant dining rewards.
+                        </p>
                     </div>
 
-                    <div class="vault-games">
+                    <div class="vault-grid">
+                        <article class="vault-card">
+                            <span class="game-tag">01 // Lucky Wheel</span>
+                            <h3>Spin & Win</h3>
+                            <p>Feeling lucky? Spin the golden wheel and discover a surprise treat for your next order.</p>
+                            <button class="btn btn-primary full-width" data-game="spin">Play Now</button>
+                        </article>
 
-                    
-                        <div class="vault-game-card">
-                        <div class="game-icon">🎡</div>
-                        <span class="game-label">LUCKY WHEEL</span>
-                        <h3>Spin & Win</h3>
-                        <p>Feeling lucky? Spin the wheel and discover your surprise reward.</p>
-                        <button class="vault-btn" onclick="openVaultGame('spin')">
-                            PLAY NOW <span>→</span>
-                        </button>
+                        <article class="vault-card">
+                            <span class="game-tag">02 // Culinary IQ</span>
+                            <h3>Foodie Trivia</h3>
+                            <p>How much do you really know about food, spices, and urban flavours?</p>
+                            <button class="btn btn-primary full-width" data-game="trivia">Play Now</button>
+                        </article>
+
+                        <article class="vault-card">
+                            <span class="game-tag">03 // Mystery Reward</span>
+                            <h3>Scratch & Win</h3>
+                            <p>Tap to scratch away the gold foil and reveal what's waiting for you.</p>
+                            <button class="btn btn-primary full-width" data-game="scratch">Play Now</button>
+                        </article>
+
+                        <article class="vault-card">
+                            <span class="game-tag">04 // Memory Challenge</span>
+                            <h3>Match the Meal</h3>
+                            <p>Find matching signature dish pairs. Test your memory against the clock!</p>
+                            <button class="btn btn-primary full-width" data-game="memory">Play Now</button>
+                        </article>
                     </div>
 
-        
-                    <div class="vault-game-card">
-                        <div class="game-icon">🧠</div>
-                        <span class="game-label">TEST YOUR KNOWLEDGE</span>
-                        <h3>Foodie Trivia</h3>
-                        <p>How much do you really know about food, cooking and flavours?</p>
-                        <button class="vault-btn" onclick="openVaultGame('trivia')">
-                        PLAY NOW <span>→</span>
-                        </button>
+                    <!-- Interactive Game Stage -->
+                    <div class="vault-stage" id="vaultPlayArea" hidden>
+                        <button class="vault-close" id="closeVaultBtn" aria-label="Close game">Close ✕</button>
+                        <div id="vaultGameContent"></div>
                     </div>
 
-            
-                    <div class="vault-game-card">
-                        <div class="game-icon">🎟️</div>
-                        <span class="game-label">MYSTERY REWARD</span>
-                        <h3>Scratch & Win</h3>
-                        <p>Scratch away the mystery and reveal what's waiting for you.</p>
-                        <button class="vault-btn" onclick="openVaultGame('scratch')">
-                        PLAY NOW <span>→</span>
-                    </button>
+                    <div class="vault-banner">
+                        <h3>Play More. Win More. Eat More.</h3>
+                        <p>Show your winning Vault code to your server or apply it at checkout.</p>
                     </div>
-
-            
-                    <div class="vault-game-card">
-                        <div class="game-icon">🍔</div>
-                        <span class="game-label">MEMORY CHALLENGE</span>
-                        <h3>Match the Meal</h3>
-                        <p>Find matching food pairs. Test your memory against the clock!</p>
-                        <button class="vault-btn" onclick="openVaultGame('memory')">
-                            PLAY NOW <span>→</span>
-                        </button>
-                    </div>
-
-                </div>
-
-                <div class="vault-play-area" id="vaultPlayArea">
-
-                    <button class="vault-close" onclick="closeVaultGame()">
-                    ✕ Close
-                    </button>
-
-                <div id="vaultGameContent"></div>
-
-                </div>
-
-                <div class="vault-footer">
-                    <h3>Play More. Win More. Eat More.</h3>
-                    <p>Your next favourite experience could be one game away.</p>
                 </div>
             </section>
 
