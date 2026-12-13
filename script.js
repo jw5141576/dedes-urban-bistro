@@ -1,8 +1,7 @@
 
-/* =========================================
-   DEDE'S URBAN BISTRO
+/*----------------------------------------
    MOBILE NAVIGATION
-========================================= */
+----------------------------------------*/
 
 const menuToggle = document.getElementById("menu-toggle");
 const mainNavigation = document.getElementById("main-navigation");
