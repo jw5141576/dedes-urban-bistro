@@ -1053,28 +1053,12 @@ section {
     border-bottom: var(--border-gold);
 }
 
-/* Keep inner content aligned to 1200px */
-.vault-section .vault-heading,
-.vault-section .vault-games,
-.vault-section .vault-play-area,
-.vault-section .vault-footer {
-    width: min(100%, var(--container-width));
-    margin-inline: auto;
-}
-
-/* 1. Vault Header */
-.vault-heading {
-    text-align: center;
-    max-width: 740px;
-    margin-bottom: 55px;
-}
-
-.vault-tag {
+.vault-badge {
     display: inline-block;
     margin-bottom: 14px;
     padding: 6px 16px;
     background: rgba(198, 161, 91, 0.1);
-    border: 1px solid rgba(198, 161, 91, 0.35);
+    border: var(--border-gold);
     border-radius: 50px;
     color: var(--gold);
     font-size: 11px;
@@ -1083,119 +1067,87 @@ section {
     text-transform: uppercase;
 }
 
-.vault-heading h2 {
-    margin-bottom: 14px;
-    color: var(--white);
-    font-size: clamp(2.2rem, 3.8vw, 3.2rem);
-}
-
-.vault-heading h2 span {
+.vault-section h2 span {
     color: var(--gold-light);
     font-style: italic;
 }
 
-.vault-heading p {
-    color: var(--text-secondary);
-    font-size: 16px;
-    line-height: 1.8;
-}
-
-/* 2. 4-Card Game Grid */
-.vault-games {
+.vault-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(4, 1fr);
     gap: 24px;
-    margin-bottom: 50px;
+    margin-bottom: 44px;
 }
 
-.vault-game-card {
+.vault-card {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    padding: 32px 26px;
-    background: linear-gradient(145deg, var(--black), var(--black-light));
+    padding: 32px 24px;
+    background: linear-gradient(145deg, var(--black), var(--black-card));
     border: var(--border-gold);
+    border-top: 3px solid var(--gold);
     border-radius: 6px;
     transition: var(--transition);
 }
 
-.vault-game-card:hover {
-    transform: translateY(-7px);
+.vault-card:hover {
+    transform: translateY(-6px);
     border-color: var(--gold);
-    box-shadow: 0 14px 35px rgba(198, 161, 91, 0.18);
+    box-shadow: var(--shadow-card);
 }
 
-.game-icon {
-    width: 54px;
-    height: 54px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 20px;
-    background: rgba(198, 161, 91, 0.08);
-    border: 1px solid rgba(198, 161, 91, 0.35);
-    border-radius: 8px;
-    font-size: 26px;
-}
-
-.game-label {
-    margin-bottom: 8px;
+.game-tag {
+    margin-bottom: 12px;
     color: var(--gold);
-    font-size: 10.5px;
+    font-size: 11px;
     font-weight: 700;
     letter-spacing: 2px;
     text-transform: uppercase;
 }
 
-.vault-game-card h3 {
-    margin-bottom: 10px;
+.vault-card h3 {
+    font-size: 1.55rem;
     color: var(--white);
-    font-size: 1.45rem;
+    margin-bottom: 10px;
 }
 
-.vault-game-card p {
-    margin-bottom: 26px;
+.vault-card p {
     color: var(--text-secondary);
     font-size: 14px;
     line-height: 1.7;
+    margin-bottom: 26px;
     flex-grow: 1;
 }
 
-.vault-game-card .vault-btn {
+.full-width {
     width: 100%;
 }
 
-/* 3. Interactive Game Play Area */
-.vault-play-area {
-    display: none;
+/* Interactive Play Stage */
+.vault-stage {
     position: relative;
-    padding: 40px 30px;
-    margin-bottom: 50px;
+    padding: 46px 32px;
+    margin-bottom: 44px;
     background: var(--black);
     border: 1px solid var(--gold);
     border-radius: 8px;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
-}
-
-.vault-play-area.active,
-.vault-play-area.is-open {
-    display: block;
+    text-align: center;
+    box-shadow: var(--shadow-card);
 }
 
 .vault-close {
     position: absolute;
-    top: 18px;
-    right: 18px;
-    padding: 8px 16px;
+    top: 16px;
+    right: 16px;
+    padding: 7px 14px;
     background: transparent;
-    border: 1px solid rgba(198, 161, 91, 0.45);
+    border: var(--border-gold);
     border-radius: 4px;
     color: var(--gold-light);
     font-size: 12px;
     font-weight: 600;
     letter-spacing: 1px;
     text-transform: uppercase;
-    cursor: pointer;
     transition: var(--transition);
 }
 
@@ -1204,30 +1156,140 @@ section {
     color: var(--black);
 }
 
-/* 4. Vault Footer Tagline */
-.vault-footer {
+/* Mini-Game UI Elements */
+.game-box {
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+.game-box h3 {
+    font-size: 2rem;
+    color: var(--gold-light);
+    margin-bottom: 10px;
+}
+
+.game-box p {
+    color: var(--text-secondary);
+    font-size: 15px;
+}
+
+.reward-code {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 10px 22px;
+    background: rgba(198, 161, 91, 0.14);
+    border: 1px dashed var(--gold);
+    border-radius: 4px;
+    color: var(--gold-light);
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.trivia-options {
+    display: grid;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.trivia-btn {
+    padding: 13px 18px;
+    background: var(--black-soft);
+    border: var(--border-gold);
+    border-radius: 4px;
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.trivia-btn:hover {
+    border-color: var(--gold);
+    background: rgba(198, 161, 91, 0.14);
+}
+
+.scratch-pad {
+    margin: 24px auto 0;
+    padding: 36px 24px;
+    background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+    color: var(--black);
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+    user-select: none;
+    transition: var(--transition);
+}
+
+.scratch-pad.revealed {
+    background: var(--black-soft);
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+}
+
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.memory-tile {
+    height: 76px;
+    background: var(--black-soft);
+    border: var(--border-gold);
+    border-radius: 6px;
+    color: var(--gold-light);
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+    transition: var(--transition);
+}
+
+.memory-tile.flipped,
+.memory-tile.matched {
+    background: var(--forest-green);
+    border-color: var(--gold);
+    color: var(--white);
+}
+
+/* Vault Bottom Banner */
+.vault-banner {
     text-align: center;
     padding: 30px 24px;
-    background: rgba(23, 61, 45, 0.28);
+    background: rgba(23, 61, 45, 0.3);
     border: var(--border-gold);
     border-radius: 6px;
 }
 
-.vault-footer h3 {
-    margin-bottom: 6px;
+.vault-banner h3 {
     color: var(--gold-light);
-    font-size: 1.45rem;
+    font-size: 1.5rem;
+    margin-bottom: 6px;
 }
 
-.vault-footer p {
+.vault-banner p {
     color: var(--text-secondary);
     font-size: 14.5px;
 }
 
 /* Responsive Adjustments */
-@media (max-width: 768px) {
-    .vault-games {
+@media (max-width: 1024px) {
+    .vault-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .vault-grid {
         grid-template-columns: 1fr;
+    }
+
+    .vault-stage {
+        padding: 48px 20px 32px;
     }
 }
 
