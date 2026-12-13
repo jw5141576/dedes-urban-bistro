@@ -1276,6 +1276,22 @@ section {
     font-size: 14.5px;
 }
 
+/* Daily Limit Notice & Voucher Card */
+.vault-voucher {
+    margin-top: 18px;
+    padding: 20px;
+    background: rgba(23, 61, 45, 0.35);
+    border: 1px solid var(--gold);
+    border-radius: 6px;
+}
+
+.vault-voucher small {
+    display: block;
+    margin-top: 10px;
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
 /* Responsive Adjustments */
 @media (max-width: 1024px) {
     .vault-grid {
