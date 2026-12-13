@@ -1,16 +1,14 @@
-
-/* =========================================
-   DEDE'S URBAN BISTRO
+/*------------------------------------
    GLOBAL DESIGN SYSTEM
-========================================= */
+--------------------------------------*/
 
-/* 1. IMPORT TYPOGRAPHY */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap');
+/*Import Typography*/
+@import url('https://googleapis.com');
 
-
-/* 2. CSS VARIABLES */
+/*Variables*/
 :root {
-    /* Brand colours */
+    /*Brand colours*/
+
     --gold: #C6A15B;
     --gold-light: #E2C990;
     --gold-dark: #9F793C;
@@ -25,77 +23,74 @@
     --forest-green: #173D2D;
     --forest-green-light: #24543F;
 
-    /* Text colours */
+    /*Text colours*/
     --text-primary: #FFFFFF;
     --text-secondary: #B8B8B8;
     --text-dark: #222222;
 
-    /* Typography */
-    --font-heading: 'Playfair Display', serif;
-    --font-body: 'Inter', sans-serif;
-
-    /* Layout */
+    /*Typography*/
+    --font-heading: 'Cormorant Garamond', serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+    /*Layout*/
     --container-width: 1200px;
     --section-padding: 100px 6%;
 
-    /* Effects */
+    /* Effects*/
     --transition: all 0.35s ease;
     --gold-shadow: 0 8px 25px rgba(198, 161, 91, 0.15);
 
     --border-gold: 1px solid rgba(198, 161, 91, 0.35);
 }
 
-
-/* 3. UNIVERSAL RESET */
+/*Universal Reset*/
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-
-/* 4. HTML FOUNDATION */
+/*HTML Foundation*/
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 90px;
 }
 
-
-/* 5. BODY STYLING */
+/*Body Styling*/
 body {
     font-family: var(--font-body);
     background-color: var(--black);
     color: var(--text-primary);
-
     font-size: 16px;
     line-height: 1.7;
-
     overflow-x: hidden;
 }
 
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
 
-/* 6. IMAGE RESPONSIVENESS */
+/*Image Responsiveness*/
 img {
     display: block;
     max-width: 100%;
     height: auto;
 }
 
-
-/* 7. LINK STYLING */
+/*Link Styling*/
 a {
     text-decoration: none;
     color: inherit;
 }
 
-
-/* 8. LIST RESET */
+/*List Reset*/
 ul {
     list-style: none;
 }
 
-
-/* 9. HEADING TYPOGRAPHY */
+/*Heading Typography*/
 h1,
 h2,
 h3,
@@ -107,15 +102,13 @@ h6 {
     line-height: 1.2;
 }
 
-
-/* 10. SECTION DEFAULTS */
+/*Selection Defaults*/
 section {
     width: 100%;
     padding: var(--section-padding);
 }
 
-
-/* 11. REUSABLE CONTAINER */
+/*Reusable Container*/
 .header-container,
 .hero-container,
 .about-container,
@@ -128,15 +121,13 @@ section {
     margin-inline: auto;
 }
 
-
-/* 12. GOLD ACCENT SELECTION */
+/*Gold Accent Selection*/
 ::selection {
     background: var(--gold);
     color: var(--black);
 }
 
-
-/* 13. REUSABLE BUTTON FOUNDATION */
+/*Reusable Button Foundation*/
 .btn,
 .order-btn,
 .reservation-btn,
@@ -164,8 +155,7 @@ section {
     transition: var(--transition);
 }
 
-
-/* BUTTON HOVER */
+/*Button Hover*/
 .btn:hover,
 .order-btn:hover,
 .reservation-btn:hover,
@@ -176,8 +166,7 @@ section {
     box-shadow: var(--gold-shadow);
 }
 
-
-/* 14. ACCESSIBILITY */
+/*Accesibility*/
 button,
 a {
     -webkit-tap-highlight-color: transparent;
@@ -189,8 +178,7 @@ a:focus-visible {
     outline-offset: 4px;
 }
 
-
-/* 15. RESPONSIVE FOUNDATION */
+/*Responsive Foundation*/
 @media (max-width: 768px) {
 
     :root {
@@ -228,13 +216,11 @@ a:focus-visible {
     }
 }
 
+/* -----------------------------------------
+   HEADER & NAVIGATION
+-------------------------------------------- */
 
-/* =========================================
-   STAGE 2: HEADER & NAVIGATION
-========================================= */
-
-
-/* 1. MAIN HEADER */
+/*Main Header*/
 .site-header {
     position: sticky;
     top: 0;
@@ -252,8 +238,7 @@ a:focus-visible {
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
 }
 
-
-/* 2. HEADER INNER CONTAINER */
+/*Header Inner Container*/
 .site-header .header-container {
     width: min(100% - 10%, 1400px);
     min-height: 90px;
@@ -267,8 +252,7 @@ a:focus-visible {
     gap: 35px;
 }
 
-
-/* 3. RESTAURANT LOGO */
+/*Restaurant Logo*/
 .profile-logo {
     display: flex;
     align-items: center;
@@ -289,8 +273,7 @@ a:focus-visible {
     transform: scale(1.06);
 }
 
-
-/* 4. DESKTOP NAVIGATION */
+/*Desktop Navigation*/
 .site-nav {
     display: flex;
     align-items: center;
@@ -322,8 +305,7 @@ a:focus-visible {
     transition: var(--transition);
 }
 
-
-/* 5. GOLD UNDERLINE HOVER EFFECT */
+/*Gold Underline Hover Effect*/
 .site-nav a::after {
     content: "";
 
@@ -349,8 +331,7 @@ a:focus-visible {
     width: 100%;
 }
 
-
-/* 6. MOBILE MENU BUTTON */
+/*Mobile Menu Button*/
 .menu-toggle {
     display: none;
 
@@ -374,8 +355,7 @@ a:focus-visible {
     transition: var(--transition);
 }
 
-
-/* Hamburger icon */
+/*Hamburger icon*/
 .menu-toggle::before {
     content: "";
 
@@ -406,11 +386,7 @@ a:focus-visible {
                 0 -7px 0 var(--black);
 }
 
-
-/* =========================================
-   7. TABLET & MOBILE NAVIGATION
-========================================= */
-
+/*Tablet & Mobile Navigation*/
 @media (max-width: 950px) {
 
     .site-header .header-container {
@@ -441,12 +417,10 @@ a:focus-visible {
         box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
     }
 
-
-    /* Show navigation when JavaScript opens it */
+    /* Show navigation when JavaScript opens it*/
     .site-nav.is-open {
         display: flex;
     }
-
 
     .site-nav ul {
         width: 100%;
@@ -484,11 +458,6 @@ a:focus-visible {
     }
 }
 
-
-/* =========================================
-   8. SMALL MOBILE DEVICES
-========================================= */
-
 @media (max-width: 480px) {
 
     .site-header .header-container {
@@ -511,24 +480,28 @@ a:focus-visible {
     }
 }
 
-/*Hero Section*/
+/*--------------------------------------
+   HERO SECTION
+----------------------------------------*/
+
 .hero-section {
-    min-height: 680px;
+    min-height: calc(100vh - 90px);
     display: flex;
     align-items: center;
-    padding: 15px 3%;
-    background-color: var(--black);
+    padding: 40px 5%;
+    background:
+        radial-gradient(circle at 82% 28%, rgba(23, 61, 45, 0.38) 0%, transparent 55%),
+        var(--black);
+    border-bottom: var(--border-gold);
 }
 
 .hero-section .hero-container {
-    width: 100%;
-    max-width: 1300px;
+    width: min(100%, 1300px);
     margin: 0 auto;
-
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1.05fr 0.95fr;
     align-items: center;
-    gap: 30px;
+    gap: 50px;
 }
 
 .hero-content {
@@ -537,7 +510,7 @@ a:focus-visible {
 
 .hero-eyebrow {
     display: inline-block;
-    margin-bottom: 25px;
+    margin-bottom: 18px;
     color: var(--gold);
     font-size: 11px;
     font-weight: 700;
@@ -546,38 +519,104 @@ a:focus-visible {
 }
 
 .hero-content h1 {
-    margin-bottom: 25px;
+    margin-bottom: 22px;
     color: var(--white);
     font-family: var(--font-heading);
-    font-size: clamp(2.8rem, 4.2vw, 4.2rem);
+    font-size: clamp(2.6rem, 4.2vw, 4.1rem);
     font-weight: 600;
-    line-height: 1.15;
-    letter-spacing: -1.5px;
+    line-height: 1.12;
+    letter-spacing: -1px;
 }
 
 .hero-content h1 span {
     display: block;
-    margin-top: 8px;
+    margin-top: 6px;
     color: var(--gold-light);
     font-style: italic;
 }
 
 .hero-description {
     max-width: 520px;
-    margin-bottom: 30px;
+    margin-bottom: 28px;
     color: var(--text-secondary);
     font-size: 15px;
-    line-height: 1.9;
+    line-height: 1.85;
 }
 
+/* Value Proposition Pills */
 .hero-highlights {
     display: flex;
     flex-wrap: wrap;
-    gap: 20px;
-    margin-bottom: 30px;
+    gap: 10px;
+    margin-bottom: 34px;
 }
 
 .hero-highlights li {
-    color: var(--text-secondary);
-    font-size: 13px;
+    padding: 7px 15px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(198, 161, 91, 0.3);
+    border-radius: 50px;
+    color: var(--gold-light);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+}
+
+/* Action Buttons Group */
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+/* Make the second button an outlined urban ghost button */
+.hero-buttons .btn:nth-child(2) {
+    background: transparent;
+    color: var(--gold);
+}
+
+.hero-buttons .btn:nth-child(2):hover {
+    background: var(--gold);
+    color: var(--black);
+}
+
+/* Hero Visual Frame */
+.hero-image {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: var(--border-gold);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.65);
+}
+
+.hero-image::after {
+    content: "";
+    position: absolute;
+    inset: 14px -14px -14px 14px;
+    border: 1px solid rgba(198, 161, 91, 0.28);
+    border-radius: 6px;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Hero Responsive */
+@media (max-width: 950px) {
+    .hero-section .hero-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .hero-image img {
+        height: 380px;
+    }
+
+    .hero-image::after {
+        display: none;
+    }
 }
