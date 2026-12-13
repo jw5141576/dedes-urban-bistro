@@ -917,9 +917,8 @@ section {
     }
 }
 
-
 /*-------------------------------------
-   STAGE 6: CATERING & EVENTS CATALOGUE
+   CATERING & EVENTS CATALOGUE SECTION
 --------------------------------------- */
 
 .catering-section {
@@ -927,118 +926,118 @@ section {
     border-bottom: var(--border-gold);
 }
 
-/* 1. Top Intro & CTA Banner */
-.catering-container {
-    text-align: center;
-    max-width: 780px;
-    margin-bottom: 65px;
-}
-
-.catering-container h2 {
-    margin-bottom: 16px;
-    color: var(--white);
-    font-size: clamp(2.1rem, 3.6vw, 3.1rem);
-}
-
-.catering-container h2::after {
-    content: "";
-    display: block;
-    width: 60px;
-    height: 2px;
-    margin: 14px auto 0;
-    background: var(--gold);
-}
-
-.catering-container p {
-    margin-bottom: 28px;
-    color: var(--text-secondary);
-    font-size: 16px;
-    line-height: 1.85;
-}
-
-/* 2. Catalogue Wrapper */
-.catering-content {
-    width: min(100%, var(--container-width));
-    margin-inline: auto;
-}
-
-.catering-content > h2 {
-    margin-bottom: 12px;
-    color: var(--gold-light);
-    font-size: clamp(1.8rem, 3vw, 2.5rem);
-}
-
-.catering-content > p {
-    max-width: 740px;
-    margin-bottom: 45px;
-    color: var(--text-secondary);
-    font-size: 15.5px;
-    line-height: 1.8;
-}
-
-.catering-content h3 {
-    margin: 50px 0 24px;
+.catalogue-subhead {
+    margin: 48px 0 24px;
     padding-bottom: 12px;
-    border-bottom: 1px solid rgba(198, 161, 91, 0.25);
-    color: var(--white);
-    font-size: 1.55rem;
+    border-bottom: var(--border-gold);
+    color: var(--gold-light);
+    font-size: 1.65rem;
 }
 
-/* 3. Event & Service Cards Grid */
-.catering-content ul {
+.catalogue-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-    gap: 28px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
 }
 
-.catering-content li {
+.catalogue-grid.three-col {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.catalogue-card {
     display: flex;
     flex-direction: column;
-    padding: 22px;
-    background: linear-gradient(145deg, var(--black-soft), var(--black-light));
+    background: var(--black-soft);
     border: var(--border-gold);
     border-radius: 6px;
-    color: var(--gold-light);
-    font-family: var(--font-heading);
-    font-size: 1.4rem;
-    font-weight: 600;
+    overflow: hidden;
     transition: var(--transition);
 }
 
-.catering-content li:hover {
+.catalogue-card:hover {
     transform: translateY(-6px);
     border-color: var(--gold);
-    box-shadow: var(--gold-shadow);
 }
 
-/* Move image to top of each card cleanly */
-.catering-content li img {
-    order: -1;
+.card-img {
+    height: 210px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.card-img img {
     width: 100%;
-    height: 220px;
+    height: 100%;
     object-fit: cover;
-    border-radius: 4px;
-    margin-bottom: 18px;
-    border-bottom: 1px solid rgba(198, 161, 91, 0.25);
+    transition: transform 0.5s ease;
 }
 
-/* Reset body font for the paragraph inside each card */
-.catering-content li p {
-    margin-top: 10px;
+.catalogue-card:hover .card-img img {
+    transform: scale(1.06);
+}
+
+.card-body {
+    padding: 22px 20px 24px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-body h4 {
+    font-size: 1.35rem;
+    color: var(--white);
+    margin-bottom: 10px;
+}
+
+.card-body p {
     color: var(--text-secondary);
-    font-family: var(--font-body);
     font-size: 14px;
-    font-weight: 400;
-    line-height: 1.7;
+    line-height: 1.65;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.card-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(198, 161, 91, 0.2);
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    transition: var(--transition);
+}
+
+.card-cta span {
+    transition: transform 0.25s ease;
+}
+
+.card-cta:hover {
+    color: var(--gold-light);
+}
+
+.card-cta:hover span {
+    transform: translateX(4px);
 }
 
 /* Responsive Adjustments */
-@media (max-width: 768px) {
-    .menu-container {
-        padding: 36px 22px;
+@media (max-width: 1024px) {
+    .catalogue-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
+}
 
-    .catering-content ul {
+@media (max-width: 900px) {
+    .catalogue-grid.three-col {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .catalogue-grid {
         grid-template-columns: 1fr;
     }
 }
